@@ -2,7 +2,7 @@
 import json
 import os
 
-FILE_NAME = "records.json"
+FILE_NAME = os.path.join(os.path.dirname(os.path.abspath(__file__)), "records.json")
 
 
 def load_records():
